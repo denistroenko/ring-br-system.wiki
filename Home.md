@@ -8,4 +8,4 @@
 
 * displaying backups on the screen with customizable highlighting of the date delta in days and the size delta as a percentage relative to previous backups
 
-* restore files from backup to source
+* recovery files from backup to source
